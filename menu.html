@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu | Hotel Grand Akkamahadevi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Grand <span>Akkamahadevi</span></div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Restaurant Menu</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: var(--bg-dark); color: var(--text-light); padding: 5rem 2rem; text-align: center; border-bottom: 4px solid var(--primary-color);">
+        <h1 style="font-family: var(--font-heading); color: var(--primary-color); font-size: 3.5rem; margin-bottom: 1rem;">Culinary Excellence</h1>
+        <p style="max-width: 700px; margin: 0 auto; color: #d1c5bc; font-size: 1.1rem;">Highly recommended by visitors on Tripadvisor, our budget-friendly dining offers the best of Vegetarian and Non-Vegetarian South Indian cuisine.</p>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title" style="margin-top: 2rem;">Our Fine Dining Menu</h2>
+        
+        <div class="grid-container">
+            
+            <!-- Food Item 1 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="images/food_thali_1774680364995.png" alt="Full South Indian Meals">
+                </div>
+                <div class="card-body">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <h3 class="card-title">Full South Indian Meals</h3>
+                        <span class="rating">5.0 ⭐</span>
+                    </div>
+                    <p class="card-desc">Highly recommended by pilgrims for quality and taste. A traditional complete feast including fresh rice, sambar, rasam, kootu, poriyal, papad, and specialty curries.</p>
+                    <div class="card-footer">
+                        <span class="price">₹150</span>
+                        <button class="btn btn-primary btn-order" style="padding: 8px 16px; font-size: 0.9rem;">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Item 2 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Kaju_curry_and_Paratha.jpg" alt="Special Kaju Curry" style="object-position: center;">
+                </div>
+                <div class="card-body">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <h3 class="card-title">Special Kaju Curry</h3>
+                        <span class="rating">4.9 ⭐</span>
+                    </div>
+                    <p class="card-desc">Our widely praised creamy cashew curry cooked with rich traditional spices. Perfect when paired with our hot, freshly prepared Chapatis.</p>
+                    <div class="card-footer">
+                        <span class="price">₹200</span>
+                        <button class="btn btn-primary btn-order" style="padding: 8px 16px; font-size: 0.9rem;">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Item 3 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Chapati_2.jpg" alt="Veg Curries & Chapatis" style="object-position: center bottom;">
+                </div>
+                <div class="card-body">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <h3 class="card-title">Hot Chapatis & Veg Curries</h3>
+                        <span class="rating">4.8 ⭐</span>
+                    </div>
+                    <p class="card-desc">Authentic Indian bread, made hot to order, served alongside an array of various seasonal vegetarian curries and sides.</p>
+                    <div class="card-footer">
+                        <span class="price">₹120</span>
+                        <button class="btn btn-primary btn-order" style="padding: 8px 16px; font-size: 0.9rem;">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Item 4 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Chicken_Chettinad.jpg" alt="Authentic Non-Veg Cuisine" style="object-position: center;">
+                </div>
+                <div class="card-body">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <h3 class="card-title">Premium Non-Veg Selection</h3>
+                        <span class="rating">4.7 ⭐</span>
+                    </div>
+                    <p class="card-desc">Explore our savory, spiced non-vegetarian curries and specialties carefully prepared by our chefs to give you an unforgettable taste of South India.</p>
+                    <div class="card-footer">
+                        <span class="price">₹250</span>
+                        <button class="btn btn-primary btn-order" style="padding: 8px 16px; font-size: 0.9rem;">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Hotel Grand Akkamahadevi</h3>
+                <p>Located in front of the Forest Office, Srisailam Project, offering traditional hospitality and budget-friendly pilgrimage experiences.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Restaurant Menu</a></li>
+                    <li><a href="rooms.html">Accommodation</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hotel Grand Akkamahadevi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

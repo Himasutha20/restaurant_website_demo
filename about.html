@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Hotel Grand Akkamahadevi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            margin-bottom: 5rem;
+        }
+        .about-section:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        .about-text {
+            flex: 1;
+        }
+        .about-img {
+            flex: 1;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            max-height: 450px;
+            border: 2px solid rgba(200, 90, 23, 0.2);
+        }
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column !important;
+                gap: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Grand <span>Akkamahadevi</span></div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">South Indian Restaurant</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: var(--primary-color); color: #fff; padding: 4rem 2rem; text-align: center;">
+        <h1 style="font-family: var(--font-heading); font-size: 3rem; margin-bottom: 1rem;">Welcome to Srisailam Project</h1>
+        <p style="font-family: var(--font-body); max-width: 650px; margin: 0 auto; color: #ffe6d9; font-size: 1.1rem;">Delivering comfortable, budget-friendly accommodations for tourists and pilgrims through YatraDham.</p>
+    </div>
+
+    <section class="container" style="margin-top: 5rem;">
+        
+        <!-- Hotel Legacy -->
+        <div class="about-section">
+            <div class="about-text">
+                <h2 style="font-size: 2.5rem;">Peaceful Stays at Sunnipenta</h2>
+                <p>Located right in front of the Forest Office in Sundipenta, Srisailam Project, Hotel Grand Akkamahadevi is your premier choice for highly-reviewed, budget-conscious accommodations during your pilgrimage or weekend getaway.</p>
+                <br>
+                <p>Whether you need an affordable Single Bed Non-AC room or a spacious 3 Bed Deluxe AC suite for your family, our facilities are designed to grant you peace of mind. Guests can relax in our serene garden, while children enjoy our dedicated Kid's Play Area.</p>
+                <br>
+                <p>We pride ourselves on maintaining an excellent standard of room service to ensure your comfort around the clock.</p>
+            </div>
+            <div class="about-img">
+                <img src="images/exterior1.png" onerror="this.src='images/featured_room_1774679389383.png'" alt="Hotel Grand Akkamahadevi exterior">
+            </div>
+        </div>
+
+        <!-- Culinary Heritage -->
+        <div class="about-section">
+            <div class="about-text">
+                <h2 style="font-size: 2.5rem;">Tripadvisor Highly Recommended Dining</h2>
+                <p>Enjoying highly praised reviews on Tripadvisor, our in-house restaurant offers an expansive menu catering to both vegetarians and non-vegetarians.</p>
+                <br>
+                <p>We are known for our incredible "Full South Indian Meals" which visitors describe as an authentic, budget-friendly feast. Don't miss out on our specialty Kaju Curry paired with hot, freshly made Chapatis alongside our variety of rich Veg and Non-Veg curries.</p>
+            </div>
+            <div class="about-img">
+                <img src="images/food_thali_1774680364995.png" alt="Full South Indian Meals">
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-bottom" style="margin-top: 2rem;">
+            <p>&copy; 2026 Hotel Grand Akkamahadevi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
